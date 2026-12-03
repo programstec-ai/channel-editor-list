@@ -1,6 +1,6 @@
-# Channel Editor transponder list
+# Satellite Devices — Channel Editor transponder list
 
-The list the Channel Editor app downloads to update a receiver file with new
+The list the Satellite Devices — Channel Editor app downloads to update a receiver file with new
 transponders. Two small XML documents, nothing else is served.
 
 | File | What it is |
